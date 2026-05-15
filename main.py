@@ -107,6 +107,6 @@ results_df = pd.DataFrame(results)
 print("\nDENYSEL SONUÇLAR TABLOSU\n")
 print(results_df)
 
-# İstersen CSV olarak kaydet
+# CSV olarak kaydet
 results_df.to_csv("deneysel_sonuclar.csv", index=False)
 
